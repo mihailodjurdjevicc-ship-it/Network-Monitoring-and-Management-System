@@ -1,0 +1,23 @@
+# Network Monitoring and Management System Requirements
+# Python 3.8+
+
+# Database
+mysql-connector-python==8.2.0
+
+# Network Operations
+netmiko==4.2.0
+pysnmp==4.4.12
+ping3==4.0.4
+python-nmap==0.7.1
+
+# Utilities
+python-dotenv==1.0.0
+schedule==1.2.0
+requests==2.31.0
+
+# Logging and Configuration
+configparser==6.0.0
+
+# Data Processing
+python-dateutil==2.8.2
+

@@ -1,0 +1,62 @@
+[monitoring]
+# Ping monitoring interval in seconds
+ping_interval = 60
+
+# Number of ping packets to send per check
+ping_count = 5
+
+# SNMP timeout in seconds
+snmp_timeout = 5
+
+# SNMP retries
+snmp_retries = 3
+
+# Maximum acceptable packet loss percentage
+max_packet_loss = 5.0
+
+# Maximum acceptable latency in milliseconds
+max_latency = 100.0
+
+# Bandwidth monitoring interval in seconds
+bandwidth_interval = 300
+
+[discovery]
+# Network scan timeout in seconds
+scan_timeout = 3
+
+# Number of concurrent scan threads
+scan_threads = 50
+
+# Ports to scan for device discovery
+common_ports = 22,23,80,443,161
+
+[config_management]
+# Automatic backup interval in hours
+backup_interval_hours = 24
+
+# Maximum number of configuration versions to keep
+max_config_versions = 10
+
+# Enable configuration change detection
+detect_changes = true
+
+[alerts]
+# Enable email alerts
+email_enabled = false
+
+# Alert cooldown period in minutes (prevents spam)
+alert_cooldown_minutes = 15
+
+# Enable console alerts
+console_alerts = true
+
+# Enable log file alerts
+log_alerts = true
+
+[network]
+# Default subnet mask for discovery
+default_subnet = 24
+
+# Enable topology discovery
+topology_discovery = true
+
